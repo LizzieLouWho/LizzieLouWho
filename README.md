@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I am Lizzie Lou
 
-<!--
-**LizzieLouWho/LizzieLouWho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Millennial paralegal and criminal justice student. I work where law, technology, and plain-language explanation meet.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a paralegal by trade and a criminal justice student by choice. Legal work involves a lot of repetitive, document-heavy tasks, and I would rather automate the tedious parts and spend my attention on the parts that need judgment.
+
+I am also a stroke survivor with ADHD. My brain routes around problems differently than most, which turns out to be useful when the standard approach is not working. It also means I care a great deal about clear structure, plain language, and tools that do not assume everyone processes information the same way.
+
+I run Legally Liz LLC.
+
+## Contact
+
+Email: Elizabethrenkel@icloud.com
+
+LinkedIn: linkedin.com/in/lizlegaltea
+
+---
+
+Nothing here is legal advice. I am a paralegal, not an attorney.
