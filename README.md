@@ -1,6 +1,6 @@
 # Hi, I am Lizzie Lou
 
-Millennial paralegal and criminal justice student. I work where law, technology, and plain-language explanation meet.
+Millennial paralegal. I work where law, technology, and plain-language explanation meet.
 
 ## About me
 
